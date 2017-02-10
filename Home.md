@@ -1,7 +1,7 @@
 The standard process of echelle spectrum reduction consists of the following steps (Horne 1986).
 
 1. Error estimation
- - produce the variancec image
+ - produce the variance image
 2. Aperture tracing
  - trace all orders available
 3. Profile modeling
